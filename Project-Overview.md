@@ -1,43 +1,83 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+# Smoke Detection System
 
+This project is involved with the development of a prototype of a smoke detection system that can be used in industrial and residential settings to avoid the hazards caused by fire accidents. The system works by detecting the presence of harmful gases and smoke. Additionally, it also has the capability to measure the temperature of the environment, which aids in the better judgment of the severity of the accident, if any. The data collected by the sensors is then processed to trigger the appropriate signal, thus avoiding catastrophic disasters.
+  
+# Motivation
+This project is intended to demonstrate the concepts that we have learned throughout the course. We have tried to implement it such that we can gain a deeper understanding of the topics covered as a part of ECEN 5013 Advanced Embedded Software Development. For the project, we take away concepts such as file operations, socket communication, inter-process communication, Buildroot setup, cross-compilation, and Linux drivers.
+
+Furthermore, through the course of this project, we plan to implement shared memory, message queues and develop drivers for communication protocols such as I2C. This supports our motivation to learn these newer concepts. 
+# Project Implementation
+![Block Diagram.png](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/blob/master/Wiki_Images/Block%20Diagram.png?raw=true)
+
+As shown in the block diagram, our project involves the use of two BeagleBone Black Rev C boards that communicate through sockets. One of the boards acts as the client which is responsible for collecting all the data from the two main sensors - gas and temperature. The collected data is then stored in a shared memory, from where the client socket reads and sends the data to the server BeagleBone board. 
+
+At the server-side of the communication interface the data received is constantly stored in a message queue, which is then read and processed to trigger indications of smoke/fire accordingly. Two peripherals namely, LEDs and an LCD screen are used as indicators of the system. 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot will be [set up](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beaglebone-Black-Hardware-Support) on both the BeagleBone Black boards.  
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+We plan to use [BeagleBone Black](https://cdn.sparkfun.com/datasheets/Dev/Beagle/BBB_SRM_C.pdf) as the only hardware platform which runs a custom designed Linux kernel using [Buildroot](https://buildroot.org/).
+
+The two BeagleBone Black boards will be borrowed from the department for the project.
+
+The following sensors and peripherals are used in the project:
+
+-   [MQ-135 Gas Sensor](https://components101.com/sensors/mq135-gas-sensor-for-air-quality)
+-   [TMP102 Temperature Sensor](https://learn.sparkfun.com/tutorials/tmp102-digital-temperature-sensor-hookup-guide/all)
+-   LEDs
+- [16 x 2 LCD Screen](http://ecee.colorado.edu/~mcclurel/hd44780u.pdf)
+ 
+  
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+We are not planning on using any open source projects as of now.
+
+  
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+As a basis for this project we intend to use only the socket server application developed in Assignment 5 of this course.
+
+  
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+-   Inter-process Communication using message queues and shared memory
+-   Inter-board Communication using sockets
+-   I2C driver
+
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+As of today, we do not intend to leverage any content from the other courses.
+
+  
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at [Buildroot Base](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh).
 
-ApplicationX code will be hosted in in a repository at [TBD]
+  
 
-We request X additional repositories for application Y and Z.
+Application code will be hosted in a repository at [Source Code Base](https://github.com/cu-ecen-5013/final-project-sarayumanagoli).
+
+  
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+[Gitanjali Suresh](mailto:Gitanjali.Suresh@colorado.edu)
+
+[Sarayu Managoli](mailto:Sarayu.Managoli@colorado.edu)
+
+  
 
 # Schedule Page
-Click here for the [Project Schedule](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/wiki/Project-Schedule)
+
+Click [here](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/wiki/Project-Schedule) for the Project Schedule.
+

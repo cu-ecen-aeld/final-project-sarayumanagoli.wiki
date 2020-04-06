@@ -71,9 +71,9 @@ Application code will be hosted in a repository at [Source Code Base](https://gi
 
 ## Team project members:
 
-[Gitanjali Suresh](mailto:Gitanjali.Suresh@colorado.edu)
+[Gitanjali Suresh](mailto:Gitanjali.Suresh@colorado.edu) - Responsible for Buildroot setup, socket server, message queue and I2C driver implementation
 
-[Sarayu Managoli](mailto:Sarayu.Managoli@colorado.edu)
+[Sarayu Managoli](mailto:Sarayu.Managoli@colorado.edu) - Responsible for implementation of socket client, shared memory and interface of peripherals
 
   
 

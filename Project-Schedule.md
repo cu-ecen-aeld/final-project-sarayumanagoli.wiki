@@ -15,8 +15,8 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Gitanjali              | [Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/1)|
-| Sprint 1     | :x:  | Gitanjali              | [Socket Server](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/2)|
+| Sprint 1     | :heavy_check_mark:  | Gitanjali              | [Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/1)|
+| Sprint 1     | :heavy_plus_sign: | Gitanjali              | [Socket Server](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/2)|
 | Sprint 1     | :heavy_plus_sign:       | Sarayu              | [Shared memory implementation](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/1) |
 | Sprint 1     | :x:                |Sarayu               | [Interface Gas sensor](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/2) |
 | Sprint 2     | :x:       | TBD              | Implementation of I2C Driver for TMP102 |

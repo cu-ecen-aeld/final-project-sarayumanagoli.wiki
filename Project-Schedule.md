@@ -17,8 +17,8 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:       | Sarayu              | [Shared memory implementation](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/1) |
 | Sprint 1     | :heavy_check_mark:       | Sarayu              | [Peripherals Functionality Check](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/3) |
 | Sprint 2     | :heavy_plus_sign:                |Sarayu               | [Interface Gas sensor](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/2) |
-| Sprint 2     | :x:       | Gitanjali              | Interface Temperature Sensor (I2C) |
-| Sprint 2     |:heavy_plus_sign:      | Gitanjali              | Socket Implementation |
+| Sprint 2     | :x:       | Gitanjali              | [Interface Temperature Sensor (I2C)](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/4) |
+| Sprint 2     |:heavy_plus_sign:      | Gitanjali              | [Socket Implementation](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/3) |
 | Sprint 3     | :x:       | Gitanjali              | Implementation of Message Queues on Server BBB |
 | Sprint 3     | :x:       | Sarayu              | Interfacing 16 X 2 LCD onto Server |
 | Sprint 3     | :x:       | Sarayu              | Interfacing LED onto Server |

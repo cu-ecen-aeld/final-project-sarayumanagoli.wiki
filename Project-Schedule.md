@@ -19,8 +19,8 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:       | Gitanjali              | [Interface Temperature Sensor (I2C)](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/4) |
 | Sprint 2     |:heavy_check_mark:      | Gitanjali              | [Socket Implementation](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/3) |
 | Sprint 2     | :heavy_check_mark:               |Sarayu               | [Interface Gas sensor](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/2) |
-| Sprint 2     |:heavy_plus_sign:      | Gitanjali              | [Integration of TMP102 with Socket Implementation](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/5) |
-| Sprint 2     | :heavy_check_mark:               |Sarayu               | [Integration of TMP102 and Gas Sensor with Shared Memory Implementation](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/4) |
-| Sprint 3     | :x:       | Gitanjali              | Implementation of Message Queues on Server BBB |
+| Sprint 2     |:heavy_check_mark:      | Gitanjali              | [Integration of TMP102 and MQ-135 with Socket Implementation](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/5) |
+| Sprint 2     | :heavy_check_mark:               |Sarayu               | [Integration of TMP102 and MQ-135 with Shared Memory Implementation](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/4) |
+| Sprint 3     | :heavy_plus_sign:       | Gitanjali              | [Message Queue Implementation](https://github.com/cu-ecen-5013/final-project-Gitanjali-Suresh/issues/6) |
 | Sprint 3     | :heavy_plus_sign:       | Sarayu              | [Interfacing 16 X 2 LCD onto Server](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/5) |
 | Sprint 3     | :x:       | Sarayu              | Interfacing LED onto Server |

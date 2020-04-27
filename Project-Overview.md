@@ -8,11 +8,11 @@ This project is intended to demonstrate the concepts that we have learned throug
 
 Furthermore, through the course of this project, we plan to implement shared memory, message queues and develop drivers for communication protocols such as I2C. This supports our motivation to learn these newer concepts. 
 # Project Implementation
-![Block Diagram.png](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/blob/master/Wiki_Images/Block%20Diagram.png?raw=true)
+![](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/blob/master/Wiki_Images/Updated%20Block%20Diagram.png)
 
 As shown in the block diagram, our project involves the use of two BeagleBone Black Rev C boards that communicate through sockets. One of the boards acts as the client which is responsible for collecting all the data from the two main sensors - gas and temperature. The collected data is then stored in a shared memory, from where the client socket reads and sends the data to the server BeagleBone board. 
 
-At the server-side of the communication interface the data received is constantly stored in a message queue, which is then read and processed to trigger indications of smoke/fire accordingly. Two peripherals namely, LEDs and an LCD screen are used as indicators of the system. 
+At the server-side of the communication interface the data received is constantly stored in a message queue, which is then read and processed to trigger indications of smoke/fire accordingly. Two LEDs, one for Gas sensor and another for Temperature sensor are used as indicators of the system. 
 
 # Target Build System
 Buildroot will be [set up](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beaglebone-Black-Hardware-Support) on both the BeagleBone Black boards.  
@@ -28,34 +28,36 @@ The following sensors and peripherals are used in the project:
 -   [MQ-135 Gas Sensor](https://components101.com/sensors/mq135-gas-sensor-for-air-quality)
 -   [TMP102 Temperature Sensor](https://learn.sparkfun.com/tutorials/tmp102-digital-temperature-sensor-hookup-guide/all)
 -   LEDs
-- [16 x 2 LCD Screen](http://ecee.colorado.edu/~mcclurel/hd44780u.pdf)
  
   
 
 # Open Source Projects Used
 
-We are not planning on using any open source projects as of now.
+We have not used any open source projects.
 
   
 
 # Previously Discussed Content
 
-As a basis for this project we intend to use only the socket server application developed in Assignment 5 of this course.
+As a basis for this project we have used the socket server application developed in Assignment 5 of this course as a reference.
 
   
 
 # New Content
 
--   Inter-process Communication using message queues and shared memory
--   Inter-board Communication using sockets
--   I2C driver
+-   Inter-process communication (IPC) using message queues and shared memory
+-   Inter-board communication using sockets
+-   I2C interface
+-   ADC interface
 
 
 # Shared Material
 
-As of today, we do not intend to leverage any content from the other courses.
+We have not leveraged any content from the other courses.
 
-  
+# Future Work
+
+Interfacing an LCD onto the server BeagleBone Black board as referenced in this [issue](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/issues/5).
 
 # Source Code Organization
 
@@ -71,9 +73,9 @@ Application code will be hosted in a repository at [Source Code Base](https://gi
 
 ## Team project members:
 
-[Gitanjali Suresh](mailto:Gitanjali.Suresh@colorado.edu) - Responsible for Buildroot setup, socket server, message queue and I2C driver implementation
+[Gitanjali Suresh](mailto:Gitanjali.Suresh@colorado.edu) - Responsible for Buildroot setup, socket implementation, message queue and I2C interface implementation
 
-[Sarayu Managoli](mailto:Sarayu.Managoli@colorado.edu) - Responsible for implementation of socket client, shared memory and interface of peripherals
+[Sarayu Managoli](mailto:Sarayu.Managoli@colorado.edu) - Responsible for implementation of shared memory, ADC interface and interface of peripherals
 
   
 

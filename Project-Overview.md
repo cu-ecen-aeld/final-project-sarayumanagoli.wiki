@@ -1,4 +1,3 @@
-# Overview
 # Smoke Detection System
 
 This project is involved with the development of a prototype of a smoke detection system that can be used in industrial and residential settings to avoid the hazards caused by fire accidents. The system works by detecting the presence of harmful gases and smoke. Additionally, it also has the capability to measure the temperature of the environment, which aids in the better judgment of the severity of the accident, if any. The data collected by the sensors is then processed to trigger the appropriate signal, thus avoiding catastrophic disasters.

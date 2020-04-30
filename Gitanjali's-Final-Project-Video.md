@@ -5,7 +5,7 @@ This page provide's an overview of Gitanjali's contribution to the AESD Final Pr
 
 # Video Outline
 
-See the video here.
+See the video [here](https://drive.google.com/file/d/1LTCA6p2Il2ClLGOrqBaL_xioHlXdM_MC/view?usp=sharing).
 
 The video demonstrates:
 

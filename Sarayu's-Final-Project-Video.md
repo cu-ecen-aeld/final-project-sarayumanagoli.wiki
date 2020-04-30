@@ -2,7 +2,7 @@
 This page provides an overview of Sarayu's contribution to the AESD Final Project - [Smoke Detection System](https://github.com/cu-ecen-5013/final-project-sarayumanagoli/wiki/Project-Overview)
 
 # Video Outline
-Click [here](url) to view the video. 
+Click [here](https://drive.google.com/file/d/1LREG7xSqXIChA6CVID3A9DrEeqi8yb4W/view?usp=sharing) to view the video. 
 The video demonstrates: 
  - Shared memory implementation 
  - Gas sensor interface  (ADC)
